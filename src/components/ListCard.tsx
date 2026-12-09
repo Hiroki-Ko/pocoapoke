@@ -2,6 +2,7 @@
 import type { MasterItem, Pokemon } from "../types";
 import { PokemonIcon } from "./PokemonIcon";
 import { displayNo } from "../lib/category";
+import { isCustomIcon } from "../lib/icons";
 import { TOWN_SHORT } from "../lib/towns";
 import { townCode } from "../lib/progress";
 
@@ -28,7 +29,13 @@ export function ListCard({ pokemon: p, index, favById, highlight, onOpen, onSimi
     <div data-index={index} className="mx-2.5 my-2 rounded-2xl bg-white p-2.5 shadow-[0_1px_3px_rgba(0,0,0,.06)]">
       <button type="button" onClick={onOpen} className="block w-full text-left">
         <div className="flex items-center gap-2.5">
-          <PokemonIcon id={p.id} name={p.name} size={48} />
+          {/* ぽこあのアイコンがまだない（PokeAPI の画像・なし）ときは「仮」の印 */}
+          <div className="relative shrink-0">
+            <PokemonIcon id={p.id} name={p.name} size={48} />
+            {!isCustomIcon(p) && (
+              <span className="absolute -right-1 -bottom-1 rounded bg-slate-500 px-1 text-[9px] leading-tight font-bold text-white">仮</span>
+            )}
+          </div>
           <div className="min-w-0 flex-1">
             <div className="truncate text-[15px] font-extrabold">
               <span className="mr-1.5 text-[11px] font-semibold text-sub">{displayNo(p)}</span>

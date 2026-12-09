@@ -32,7 +32,7 @@
 
 ## アイコン
 - ゲーム内アイコン（優先）: `public/icons/custom/<pokemon_ms.id>.png`、名前で決まるものは `public/icons/custom/key-<画像キー>.png`
-- 予備: PokeAPI のスプライトを余白を切って `public/icons/<key>.png` に保存
+- 予備: PokeAPI のスプライトを余白を切って `public/icons/<key>.png` に保存（一覧ではゲーム内アイコンがないポケモンに「仮」の印）
 - 追加・変更したら `node scripts/build-icons.mjs` で `src/data/customIcons.json` などを作り直す（ファビコン・アプリアイコンもここで作られる）
 - アプリのアイコン: ホーム画面・起動画面とも、公式配布画像から切り抜いたフワンテ＆メタモン（`icon-maskable-512.png`、元画像は `scripts/assets/drifloon-ditto.png`）。Android 12 以降は起動画面にホーム画面のアイコンが出るため、起動画面だけ別にはできない
 

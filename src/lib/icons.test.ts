@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { spriteKey, iconSrc } from "./icons";
+import { spriteKey, iconSrc, isCustomIcon } from "./icons";
 import customIcons from "../data/customIcons.json";
 
 describe("spriteKey", () => {
@@ -79,4 +79,12 @@ describe("iconSrc（図鑑に合わせた名前・すがた違いのゲーム内
     ["カビゴン", "/icons/custom/key-143.png"],
   ])("%s → %s", (name, src) => expect(iconSrc({ id: 9999, name })).toBe(src));
   it("ストリンダー(ハイなすがた) は通常のハイ", () => expect(spriteKey("ストリンダー(ハイなすがた)")).toBe("849"));
+});
+
+describe("isCustomIcon（ぽこあのアイコンかどうか）", () => {
+  it("ゲーム内アイコンがあれば true、PokeAPI の画像やアイコンなしは false", () => {
+    expect(isCustomIcon({ id: 1, name: "フシギダネ" })).toBe(true);
+    expect(isCustomIcon({ id: 999999, name: "マホイップ(めちゃもり)" })).toBe(false);
+    expect(isCustomIcon({ id: 999999, name: "そんなポケモンはいない" })).toBe(false);
+  });
 });

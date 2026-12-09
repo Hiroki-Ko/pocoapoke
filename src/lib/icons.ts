@@ -58,3 +58,8 @@ export function iconSrc(p: { id: number; name: string }): string | null {
   if ((customKeyIcons as string[]).includes(key)) return `/icons/custom/key-${key}.png`;
   return `/icons/${key}.png`;
 }
+
+// ぽこあのゲーム内アイコンを使っているか（PokeAPI の画像やアイコンなしは false。一覧で印を付ける）
+export function isCustomIcon(p: { id: number; name: string }): boolean {
+  return iconSrc(p)?.includes("/custom/") ?? false;
+}
