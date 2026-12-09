@@ -33,7 +33,7 @@ type LoadedPokemon = {
 };
 
 const EMPTY: FormState = {
-  category: POKEMON_CATEGORY.DLC, // 今後は本編を選ぶことはほぼ無いため初期値は DLC
+  category: POKEMON_CATEGORY.DLC2, // これから登録が増えるのは最新の DLC（どきどき）なので初期値にする
   number: null,
   name: "",
   specialty1: null,

@@ -10,7 +10,7 @@ CREATE TABLE master_code (
 
 CREATE TABLE pokemon_ms (
   id           INTEGER PRIMARY KEY AUTOINCREMENT,
-  category     TEXT    NOT NULL DEFAULT 'main', -- main / ex / dlc など
+  category     TEXT    NOT NULL DEFAULT 'main', -- main / ex / dlc（うみぞこ）/ dlc2（どきどき）など
   number       INTEGER,                          -- 通常図鑑番号（EXはnull）
   local_number INTEGER,                          -- EX/DLC内部番号（mainはnull）
   name         TEXT    NOT NULL,

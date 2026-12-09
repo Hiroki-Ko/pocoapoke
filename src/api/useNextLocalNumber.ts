@@ -8,6 +8,6 @@ export const useNextLocalNumber = (category: PokemonCategory) => {
       const res = await fetch(`/api/getNextLocalNumber?category=${category}`);
       return res.json();
     },
-    enabled: category === "ex" || category === "dlc",
+    enabled: category !== "main",
   });
 };

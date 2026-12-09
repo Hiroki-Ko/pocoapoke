@@ -3,7 +3,8 @@
 import type { ReactNode } from "react";
 import type { MasterItem } from "../types";
 import type { Master } from "../api/useMasterCodes";
-import { MASTER_CLASS, POKEMON_CATEGORY, type PokemonCategory } from "../constants";
+import { MASTER_CLASS, type PokemonCategory } from "../constants";
+import { CATEGORY_INFO } from "../lib/category";
 import { PokemonIcon } from "./PokemonIcon";
 import { Chip } from "./Chip";
 import { Switch } from "./Switch";
@@ -21,11 +22,8 @@ export type FormState = {
   showInProgress: boolean;
 };
 
-const CATEGORY_OPTIONS: { value: PokemonCategory; label: string }[] = [
-  { value: POKEMON_CATEGORY.DLC, label: "DLC" },
-  { value: POKEMON_CATEGORY.EX, label: "EX" },
-  { value: POKEMON_CATEGORY.MAIN, label: "本編" },
-];
+// 区分のボタン（新しい DLC ほど左。区分の一覧は src/lib/category.ts）
+const CATEGORY_OPTIONS = [...CATEGORY_INFO].reverse();
 const TASTE_CODE_MAX = 5; // 好きなもの code 1〜5 は味
 
 type Props = {

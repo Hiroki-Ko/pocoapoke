@@ -10,7 +10,8 @@ export const MASTER_CLASS = {
 export type MasterClass = (typeof MASTER_CLASS)[keyof typeof MASTER_CLASS];
 
 export const POKEMON_CATEGORY = {
-  DLC: "dlc",
+  DLC: "dlc", // DLC1 うみぞこ
+  DLC2: "dlc2", // DLC2 どきどきデコレーション
   EX: "ex",
   MAIN: "main",
 } as const;

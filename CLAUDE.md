@@ -10,6 +10,7 @@
 - API: Cloudflare Pages Functions（`functions/api/*.ts`）。`functions/` には `onRequest*` を持つファイルだけを置く（共通処理は `functions/lib/`、定数は `src/`）
 - DB: Cloudflare D1（db 名 `pocoapoke`）。スキーマは `seeds/schema.sql`、変更は `migrations/` に連番で追加
 - 本番: https://pocoapoke.pages.dev （master に push すると自動デプロイ）
+- ポケモンの区分（`pokemon_ms.category`）: main（本編・全国図鑑番号）／ex／dlc（うみぞこ）／dlc2（どきどき）。main 以外は区分ごとに 1 から `local_number`。DLC が増えたら `src/constants.ts` と `src/lib/category.ts` に 1 行ずつ足す（API は dlc+数字 を受け付ける）
 - 画面: 一覧 `/`、住みごこち `/progress`、家具さがし `/furniture`、登録 `/register`、編集 `/edit/:id`
 - ホーム画面にインストールできる（`public/manifest.webmanifest`、`theme-color` は #ffd84d）
 

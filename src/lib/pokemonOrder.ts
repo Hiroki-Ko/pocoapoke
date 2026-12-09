@@ -1,6 +1,6 @@
 // /pocoapoke/src/lib/pokemonOrder.ts
-// 一覧の「通常」表示順: 本編(番号昇順) → EX(ローカル番号昇順) → DLC(ローカル番号昇順)
-const CATEGORY_ORDER: Record<string, number> = { main: 0, ex: 1, dlc: 2 };
+// 一覧の「通常」表示順: 本編(番号昇順) → EX → うみぞこ → どきどき …（それぞれローカル番号昇順。区分の順は src/lib/category.ts）
+import { CATEGORY_ORDER } from "./category";
 
 export function defaultPokemonCompare(
   a: { category: string; number: number | null; local_number: number | null },

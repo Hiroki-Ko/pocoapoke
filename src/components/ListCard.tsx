@@ -1,6 +1,7 @@
 // /pocoapoke/src/components/ListCard.tsx
 import type { MasterItem, Pokemon } from "../types";
 import { PokemonIcon } from "./PokemonIcon";
+import { displayNo } from "../lib/category";
 import { TOWN_SHORT } from "../lib/towns";
 import { townCode } from "../lib/progress";
 
@@ -16,9 +17,6 @@ type Props = {
 const tag = "rounded-md px-1.5 py-px text-[11px]";
 const hit = "bg-brand text-white font-bold";
 
-export function displayNo(p: Pokemon) {
-  return p.number ?? `${p.category.toUpperCase()}${p.local_number ?? ""}`;
-}
 
 export function ListCard({ pokemon: p, index, favById, highlight, onOpen, onSimilar }: Props) {
   const town = townCode(p);
@@ -33,7 +31,7 @@ export function ListCard({ pokemon: p, index, favById, highlight, onOpen, onSimi
           <PokemonIcon id={p.id} name={p.name} size={48} />
           <div className="min-w-0 flex-1">
             <div className="truncate text-[15px] font-extrabold">
-              <span className="mr-1.5 text-[11px] font-semibold text-sub">No.{displayNo(p)}</span>
+              <span className="mr-1.5 text-[11px] font-semibold text-sub">{displayNo(p)}</span>
               {p.name}
             </div>
             <div className="mt-0.5 flex flex-wrap gap-1">

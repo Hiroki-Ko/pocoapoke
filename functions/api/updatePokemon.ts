@@ -1,3 +1,4 @@
+import { isPokemonCategory } from "../lib/category";
 // /pocoapoke/functions/api/updatePokemon.ts
 // 登録済みポケモン(pokemon_ms)の情報を更新する。
 // placeCode が指定された場合のみ pokemon_status.place_code（住んでる街）も更新する。
@@ -24,7 +25,7 @@ export async function onRequestPost(context) {
   if (!Number.isInteger(id) || id <= 0) {
     return Response.json({ success: false, error: "idが不正です" }, { status: 400 });
   }
-  if (!["main", "ex", "dlc"].includes(category)) {
+  if (!isPokemonCategory(category)) {
     return Response.json({ success: false, error: "categoryが不正です" }, { status: 400 });
   }
   if (!name || String(name).trim() === "") {

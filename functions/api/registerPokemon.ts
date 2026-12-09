@@ -1,5 +1,6 @@
 // /pocoapoke/functions/api/registerPokemon.ts
 import { isMasterOf } from "../lib/status";
+import { isPokemonCategory } from "../lib/category";
 export async function onRequestPost(context) {
   const { env, request } = context;
   const body = await request.json();
@@ -18,7 +19,7 @@ export async function onRequestPost(context) {
   } = body;
 
   // サーバーサイドバリデーション
-  if (!["main", "ex", "dlc"].includes(category)) {
+  if (!isPokemonCategory(category)) {
     return Response.json({ success: false, error: "categoryが不正です" }, { status: 400 });
   }
   if (!name || String(name).trim() === "") {

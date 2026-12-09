@@ -1,10 +1,11 @@
+import { isPokemonCategory } from "../lib/category";
 // /pocoapoke/functions/api/getNextLocalNumber.ts
 export async function onRequestGet({ env, request }) {
   const url = new URL(request.url);
   const category = url.searchParams.get("category");
 
-  if (category !== "ex" && category !== "dlc") {
-    return Response.json({ error: "category must be 'ex' or 'dlc'" }, { status: 400 });
+  if (!isPokemonCategory(category) || category === "main") {
+    return Response.json({ error: "category must be 'ex' or 'dlc…'" }, { status: 400 });
   }
 
   const { results } = await env.DB

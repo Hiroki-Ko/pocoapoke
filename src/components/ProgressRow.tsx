@@ -1,6 +1,7 @@
 // /pocoapoke/src/components/ProgressRow.tsx
 import type { MasterItem, Pokemon } from "../types";
 import { PokemonIcon } from "./PokemonIcon";
+import { displayNo } from "../lib/category";
 import { EvalBadge } from "./EvalBadge";
 import { evalCode, isCared, todayWish } from "../lib/progress";
 
@@ -13,9 +14,6 @@ type Props = {
   picked?: boolean; // 家具さがしの「ポケモンから」で選んでいる（引っ越し・家具の配置の確認用に目立たせる）
 };
 
-function displayNo(p: Pokemon) {
-  return p.number ?? `${p.category.toUpperCase()}${p.local_number ?? ""}`;
-}
 
 export function ProgressRow({ pokemon: p, taste, showNumber, onOpen, onToggleCare, picked = false }: Props) {
   const cared = isCared(p);
@@ -26,7 +24,7 @@ export function ProgressRow({ pokemon: p, taste, showNumber, onOpen, onToggleCar
         <PokemonIcon id={p.id} name={p.name} size={48} />
         <div className="min-w-0 flex-1">
           <div className="truncate text-[15px] font-extrabold">
-            {showNumber && <span className="mr-1.5 text-[11px] font-semibold text-sub">No.{displayNo(p)}</span>}
+            {showNumber && <span className="mr-1.5 text-[11px] font-semibold text-sub">{displayNo(p)}</span>}
             {p.name}
             {picked && <span className="ml-1.5 rounded bg-amber-400 px-1 align-middle text-[10px] font-bold text-white">🪑家具さがし中</span>}
           </div>
