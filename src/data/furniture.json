@@ -862,8 +862,18 @@
     "image": "flower-backpack.png"
   },
   {
+    "slug": "office-desk",
+    "name": "オフィスデスク",
+    "en": "Office desk",
+    "tag": "",
+    "favorites": [
+      44
+    ],
+    "image": "office-desk.png"
+  },
+  {
     "slug": "office-chair",
-    "name": "オフィスチェア",
+    "name": "オフィスのイス",
     "en": "Office chair",
     "tag": "relaxation",
     "favorites": [
@@ -873,16 +883,6 @@
       47
     ],
     "image": "office-chair.png"
-  },
-  {
-    "slug": "office-desk",
-    "name": "オフィスデスク",
-    "en": "Office desk",
-    "tag": "",
-    "favorites": [
-      44
-    ],
-    "image": "office-desk.png"
   },
   {
     "slug": "office-cabinet",
@@ -926,6 +926,23 @@
     "image": "office-locker.png"
   },
   {
+    "slug": "bathtime-set",
+    "name": "おふろセット",
+    "en": "Bathtime set",
+    "tag": "toy",
+    "favorites": [
+      6,
+      7,
+      9,
+      15,
+      17,
+      18,
+      25,
+      40
+    ],
+    "image": "bathtime-set.png"
+  },
+  {
     "slug": "lunch-box",
     "name": "おべんとう",
     "en": "Lunch box",
@@ -938,6 +955,74 @@
       26
     ],
     "image": "lunch-box.png"
+  },
+  {
+    "slug": "ornate-chair",
+    "name": "オリエンタルなイス",
+    "en": "Ornate chair",
+    "tag": "relaxation",
+    "favorites": [
+      8,
+      10,
+      15,
+      20,
+      31,
+      47
+    ],
+    "image": "ornate-chair.png"
+  },
+  {
+    "slug": "ornate-decorative-shelf",
+    "name": "オリエンタルなかざりだな",
+    "en": "Ornate decorative shelf",
+    "tag": "decoration",
+    "favorites": [
+      7,
+      15,
+      18,
+      20,
+      41
+    ],
+    "image": "ornate-decorative-shelf.png"
+  },
+  {
+    "slug": "ornate-stand",
+    "name": "オリエンタルなだい",
+    "en": "Ornate stand",
+    "tag": "decoration",
+    "favorites": [
+      8,
+      9,
+      10,
+      15,
+      20,
+      22
+    ],
+    "image": "ornate-stand.png"
+  },
+  {
+    "slug": "ornate-table",
+    "name": "オリエンタルなテーブル",
+    "en": "Ornate table",
+    "tag": "",
+    "favorites": [
+      20
+    ],
+    "image": "ornate-table.png"
+  },
+  {
+    "slug": "ornate-bed",
+    "name": "オリエンタルなベッド",
+    "en": "Ornate bed",
+    "tag": "relaxation",
+    "favorites": [
+      8,
+      15,
+      20,
+      31,
+      47
+    ],
+    "image": "ornate-bed.png"
   },
   {
     "slug": "music-box",
@@ -2297,60 +2382,6 @@
     "image": "microscope.png"
   },
   {
-    "slug": "ornate-chair",
-    "name": "ごうかなイス",
-    "en": "Ornate chair",
-    "tag": "relaxation",
-    "favorites": [
-      8,
-      10,
-      15,
-      20,
-      31,
-      47
-    ],
-    "image": "ornate-chair.png"
-  },
-  {
-    "slug": "ornate-decorative-shelf",
-    "name": "ごうかなかざりだな",
-    "en": "Ornate decorative shelf",
-    "tag": "decoration",
-    "favorites": [
-      7,
-      15,
-      18,
-      20,
-      41
-    ],
-    "image": "ornate-decorative-shelf.png"
-  },
-  {
-    "slug": "ornate-stand",
-    "name": "ごうかなスタンド",
-    "en": "Ornate stand",
-    "tag": "decoration",
-    "favorites": [
-      8,
-      9,
-      10,
-      15,
-      20,
-      22
-    ],
-    "image": "ornate-stand.png"
-  },
-  {
-    "slug": "ornate-table",
-    "name": "ごうかなテーブル",
-    "en": "Ornate table",
-    "tag": "",
-    "favorites": [
-      20
-    ],
-    "image": "ornate-table.png"
-  },
-  {
     "slug": "extravagant-flowers",
     "name": "ごうかなはな",
     "en": "Extravagant flowers",
@@ -2362,20 +2393,6 @@
       41
     ],
     "image": "extravagant-flowers.png"
-  },
-  {
-    "slug": "ornate-bed",
-    "name": "ごうかなベッド",
-    "en": "Ornate bed",
-    "tag": "relaxation",
-    "favorites": [
-      8,
-      15,
-      20,
-      31,
-      47
-    ],
-    "image": "ornate-bed.png"
   },
   {
     "slug": "construction-supplies",
@@ -2951,18 +2968,18 @@
     "image": "jirachi-lamp.png"
   },
   {
-    "slug": "sink",
+    "slug": "modern-sink",
     "name": "シンク",
-    "en": "Sink",
+    "en": "Modern sink",
     "tag": "toy",
     "favorites": [
-      8,
       22,
       25,
       35,
-      40
+      40,
+      44
     ],
-    "image": "sink.png"
+    "image": "modern-sink.png"
   },
   {
     "slug": "pearl-streetlight",
@@ -3310,18 +3327,18 @@
     "image": "windup-inkay.png"
   },
   {
-    "slug": "modern-sink",
+    "slug": "sink",
     "name": "せんめんだい",
-    "en": "Modern sink",
+    "en": "Sink",
     "tag": "toy",
     "favorites": [
+      8,
       22,
       25,
       35,
-      40,
-      44
+      40
     ],
-    "image": "modern-sink.png"
+    "image": "sink.png"
   },
   {
     "slug": "control-unit",
@@ -3555,6 +3572,18 @@
     "image": "small-stage.png"
   },
   {
+    "slug": "chain-lamp",
+    "name": "チェーンランプ",
+    "en": "Chain lamp",
+    "tag": "decoration",
+    "favorites": [
+      14,
+      28,
+      48
+    ],
+    "image": "chain-lamp.png"
+  },
+  {
     "slug": "map-and-compass",
     "name": "ちずとコンパス",
     "en": "Map and compass",
@@ -3683,6 +3712,20 @@
       41
     ],
     "image": "pitcher-plant-pot.png"
+  },
+  {
+    "slug": "book-stack",
+    "name": "つまれたほん",
+    "en": "Book stack",
+    "tag": "toy",
+    "favorites": [
+      7,
+      15,
+      22,
+      41,
+      46
+    ],
+    "image": "book-stack.png"
   },
   {
     "slug": "toy-blocks",
@@ -4489,23 +4532,6 @@
       42
     ],
     "image": "picnic-basket.png"
-  },
-  {
-    "slug": "bathtime-set",
-    "name": "バスタイムセット",
-    "en": "Bathtime set",
-    "tag": "toy",
-    "favorites": [
-      6,
-      7,
-      9,
-      15,
-      17,
-      18,
-      25,
-      40
-    ],
-    "image": "bathtime-set.png"
   },
   {
     "slug": "bathtub",
@@ -5337,8 +5363,19 @@
     "image": "town-streetlight.png"
   },
   {
+    "slug": "marine-chair",
+    "name": "マリンなイス",
+    "en": "Marine chair",
+    "tag": "relaxation",
+    "favorites": [
+      8,
+      10
+    ],
+    "image": "marine-chair.png"
+  },
+  {
     "slug": "marine-closet",
-    "name": "マリンクローゼット",
+    "name": "マリンなクローゼット",
     "en": "Marine closet",
     "tag": "decoration",
     "favorites": [
@@ -5353,7 +5390,7 @@
   },
   {
     "slug": "marine-sofa",
-    "name": "マリンソファ",
+    "name": "マリンなソファ",
     "en": "Marine sofa",
     "tag": "relaxation",
     "favorites": [
@@ -5366,19 +5403,8 @@
     "image": "marine-sofa.png"
   },
   {
-    "slug": "marine-chair",
-    "name": "マリンチェア",
-    "en": "Marine chair",
-    "tag": "relaxation",
-    "favorites": [
-      8,
-      10
-    ],
-    "image": "marine-chair.png"
-  },
-  {
     "slug": "marine-chest",
-    "name": "マリンチェスト",
+    "name": "マリンなチェスト",
     "en": "Marine chest",
     "tag": "decoration",
     "favorites": [
@@ -5393,7 +5419,7 @@
   },
   {
     "slug": "marine-table",
-    "name": "マリンテーブル",
+    "name": "マリンなテーブル",
     "en": "Marine table",
     "tag": "",
     "favorites": [
@@ -5404,7 +5430,7 @@
   },
   {
     "slug": "marine-dresser",
-    "name": "マリンドレッサー",
+    "name": "マリンなドレッサー",
     "en": "Marine dresser",
     "tag": "toy",
     "favorites": [
@@ -6073,20 +6099,8 @@
     "image": "resort-sofa.png"
   },
   {
-    "slug": "resort-bed",
-    "name": "リゾートなベッド",
-    "en": "Resort bed",
-    "tag": "relaxation",
-    "favorites": [
-      10,
-      31,
-      47
-    ],
-    "image": "resort-bed.png"
-  },
-  {
     "slug": "resort-hammock",
-    "name": "リゾートなベッド",
+    "name": "リゾートなハンモック",
     "en": "Resort hammock",
     "tag": "relaxation",
     "favorites": [
@@ -6098,6 +6112,18 @@
       48
     ],
     "image": "resort-hammock.png"
+  },
+  {
+    "slug": "resort-bed",
+    "name": "リゾートなベッド",
+    "en": "Resort bed",
+    "tag": "relaxation",
+    "favorites": [
+      10,
+      31,
+      47
+    ],
+    "image": "resort-bed.png"
   },
   {
     "slug": "resort-light",
@@ -6304,20 +6330,6 @@
     "image": "wooden-bed.png"
   },
   {
-    "slug": "chain-lamp",
-    "name": "Chain lamp",
-    "en": "Chain lamp",
-    "tag": "decoration",
-    "favorites": [
-      14,
-      28,
-      48
-    ],
-    "image": "chain-lamp.png",
-    "noJa": true,
-    "order": 345
-  },
-  {
     "slug": "teaware-set",
     "name": "Teaware set",
     "en": "Teaware set",
@@ -6347,21 +6359,5 @@
     "image": "party-ball.png",
     "noJa": true,
     "order": 1419
-  },
-  {
-    "slug": "book-stack",
-    "name": "Book stack",
-    "en": "Book stack",
-    "tag": "toy",
-    "favorites": [
-      7,
-      15,
-      22,
-      41,
-      46
-    ],
-    "image": "book-stack.png",
-    "noJa": true,
-    "order": 1421
   }
 ]
